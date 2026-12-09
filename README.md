@@ -278,7 +278,8 @@ public class MainActivity extends Activity {
 
 ## 6. EXPECTED OUTPUT
 
-<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/cdbe9c39-b6f3-4b2d-8282-de454f126de4" />
+<img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/44e4eaf2-2c11-418a-95bf-12f7ae32867d" />
+
 
 
 
